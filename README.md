@@ -83,7 +83,9 @@ Las compilaciones se probaron en Linux ARM64 bajo QEMU a 44,1 y 48 kHz. Queda pe
 
 ### Herramientas para S2400
 
-[TT6 Converter](https://github.com/TTplugs/TT6_Converter) convierte datos de voz DX7 en formato SysEx a presets para TT6.
+**[Descargar TT6 Converter R1 (HTML)](https://github.com/TTplugs/TT6_Converter/releases/download/tt6-r1/TT6-Converter-R1.html)** · [Código y documentación](https://github.com/TTplugs/TT6_Converter)
+
+Abre el archivo en tu navegador para convertir voces DX7 en formato SysEx a presets FXP o JSON para TT6 R1. También puedes exportar un banco completo en un ZIP. Funciona sin conexión.
 
 [Ver repositorios de S2400](https://github.com/search?q=user%3ATTplugs+topic%3As2400&type=repositories) · [Volver al índice](#ttplugs)
 
