@@ -1,5 +1,13 @@
 # TTplugs
 
+Plugins y herramientas para samplers y cajas de ritmos.
+
+| Máquina | Catálogo público |
+| --- | --- |
+| [Isla Instruments S2400](#isla-instruments-s2400) | 26 plugins LV2 · 15 ZIP para ARM64 |
+| [Akai MPC](#akai-mpc) | Sin descargas públicas |
+| [Roland SP-404MKII](#roland-sp-404mkii) | Sin descargas públicas |
+
 ## Isla Instruments S2400
 
 **26 plugins LV2 · 15 descargas · Linux ARM64 · R1**
@@ -70,3 +78,21 @@ Un solo ZIP incluye los siete efectos. Puedes combinarlos en el orden que prefie
 3. Vuelve a escanear los plugins en la S2400. Empieza con el volumen bajo y prueba los ajustes guardados en una copia del proyecto.
 
 Las compilaciones R1 se probaron en Linux ARM64 bajo QEMU a 44,1 y 48 kHz. Queda pendiente la validación en la S2400 física.
+
+### Herramientas para S2400
+
+[TT6 Converter](https://github.com/TTplugs/TT6_Converter) convierte datos de voz DX7 en formato SysEx a presets para TT6.
+
+[Ver repositorios de S2400](https://github.com/search?q=user%3ATTplugs+topic%3As2400&type=repositories) · [Volver al índice](#ttplugs)
+
+## Akai MPC
+
+Esta sección reúne los proyectos para MPC en modo autónomo. Aún no hay descargas públicas para esta plataforma.
+
+[Ver repositorios de MPC](https://github.com/search?q=user%3ATTplugs+topic%3Ampc&type=repositories) · [Volver al índice](#ttplugs)
+
+## Roland SP-404MKII
+
+Aquí se publicarán los proyectos para la SP-404MKII junto con la versión de firmware compatible y las instrucciones de cada proyecto. Aún no hay descargas públicas.
+
+[Ver repositorios de SP-404MKII](https://github.com/search?q=user%3ATTplugs+topic%3Asp404mk2&type=repositories) · [Volver al índice](#ttplugs)
