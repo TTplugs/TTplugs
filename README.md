@@ -4,13 +4,15 @@ Plugins y herramientas para samplers y cajas de ritmos.
 
 | Máquina | Catálogo público |
 | --- | --- |
-| [Isla Instruments S2400](#isla-instruments-s2400) | 26 plugins LV2 · 15 ZIP para ARM64 |
+| [Isla Instruments S2400](#isla-instruments-s2400) | 26 plugins LV2 · ZIP completo y 15 descargas por proyecto |
 | [Akai MPC](#akai-mpc) | Sin descargas públicas |
 | [Roland SP-404MKII](#roland-sp-404mkii) | Sin descargas públicas |
 
 ## Isla Instruments S2400
 
-**26 plugins LV2 · 15 descargas · Linux ARM64**
+**[Descargar los 26 plugins en un solo ZIP · ARM64 · 741 KiB](https://github.com/TTplugs/TTplugs/releases/download/s2400-pack-v1/TTplugs-S2400-26-LV2-ARM64.zip)**
+
+El paquete incluye **VinylTT R2** y los otros **25 plugins R1**. También puedes elegir entre las 15 descargas del catálogo.
 
 [Instrumentos](#instrumentos) · [DrumSynth](#drumsynth) · [Cinta y vinilo](#cinta-y-vinilo) · [TT-20](#tt-20) · [Dinámica y graves](#dinámica-y-graves) · [Instalación](#instalación)
 
