@@ -10,7 +10,7 @@ Plugins y herramientas para samplers y cajas de ritmos.
 
 ## Isla Instruments S2400
 
-**26 plugins LV2 · 15 descargas · Linux ARM64 · R1**
+**26 plugins LV2 · 15 descargas · Linux ARM64**
 
 [Instrumentos](#instrumentos) · [DrumSynth](#drumsynth) · [Cinta y vinilo](#cinta-y-vinilo) · [TT-20](#tt-20) · [Dinámica y graves](#dinámica-y-graves) · [Instalación](#instalación)
 
@@ -46,7 +46,7 @@ Un solo ZIP incluye los seis instrumentos. Puedes instalar cada voz por separado
 | [TTape202](https://github.com/TTplugs/TTape202/blob/main/docs/TTape202.md) | Eco de cinta de cuatro cabezales con divisiones de tempo y control de las colas al cambiar de modo. | [ZIP](https://github.com/TTplugs/TTape202/releases/download/s2400-r1/TTape202-S2400-R1-ARM64.zip) |
 | [LosTT](https://github.com/TTplugs/LosTT/blob/main/docs/LosTT.md) | Doce perfiles de coloración con fluctuaciones de velocidad, fallos de reproducción y apertura estéreo. | [ZIP](https://github.com/TTplugs/LosTT/releases/download/s2400-r1/LosTT-S2400-R1-ARM64.zip) |
 | [MelloTTape](https://github.com/TTplugs/MelloTTape/blob/main/docs/MelloTTape.md) | Degradación de cinta inspirada en el Mellotron, con frenado y arranque de velocidad variable. | [ZIP](https://github.com/TTplugs/MelloTTape/releases/download/s2400-r1/MelloTTape-S2400-R1-ARM64.zip) |
-| [VinylTT](https://github.com/TTplugs/VinylTT/blob/main/docs/VinylTT.md) | Emulación de tocadiscos con ruido de superficie, marcas sincronizadas con las revoluciones y freno. | [ZIP](https://github.com/TTplugs/VinylTT/releases/download/s2400-r1/VinylTT-S2400-R1-ARM64.zip) |
+| [VinylTT](https://github.com/TTplugs/VinylTT/blob/main/docs/VinylTT.md) | R2 incorpora ruido de superficie granular en Dust. Incluye marcas sincronizadas con el giro y freno de plato. | [ZIP R2](https://github.com/TTplugs/VinylTT/releases/download/s2400-r2/VinylTT-S2400-R2-ARM64.zip) |
 | [Origen](https://github.com/TTplugs/Origen/blob/main/docs/Origen.md) | Efecto lo-fi con reducción de frecuencia de muestreo, saturación, modulación y chorus. | [ZIP](https://github.com/TTplugs/Origen/releases/download/s2400-r1/Origen-S2400-R1-ARM64.zip) |
 
 ### TT-20
@@ -77,7 +77,7 @@ Un solo ZIP incluye los siete efectos. Puedes combinarlos en el orden que prefie
 2. Copia las carpetas `.lv2` que quieras instalar al directorio de plugins de la tarjeta. Mantén juntos el archivo `.so` y los dos archivos `.ttl` de cada plugin.
 3. Vuelve a escanear los plugins en la S2400. Empieza con el volumen bajo y prueba los ajustes guardados en una copia del proyecto.
 
-Las compilaciones R1 se probaron en Linux ARM64 bajo QEMU a 44,1 y 48 kHz. Queda pendiente la validación en la S2400 física.
+Las compilaciones se probaron en Linux ARM64 bajo QEMU a 44,1 y 48 kHz. Queda pendiente la validación en la S2400 física.
 
 ### Herramientas para S2400
 
