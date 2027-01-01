@@ -1,102 +1,102 @@
 # TTplugs
 
-Plugins y herramientas para samplers y cajas de ritmos.
+Plugins and tools for samplers and drum machines.
 
-| Máquina | Catálogo público |
+| Hardware | Public downloads |
 | --- | --- |
-| [Isla Instruments S2400](#isla-instruments-s2400) | 26 plugins LV2 · ZIP completo y 15 descargas por proyecto |
-| [Akai MPC](#akai-mpc) | Sin descargas públicas |
-| [Roland SP-404MKII](#roland-sp-404mkii) | Sin descargas públicas |
+| [Isla Instruments S2400](#isla-instruments-s2400) | 26 LV2 plugins · Full bundle and 15 project downloads |
+| [Akai MPC](#akai-mpc) | No public downloads yet |
+| [Roland SP-404MKII](#roland-sp-404mkii) | No public downloads yet |
 
 ## Isla Instruments S2400
 
-**[Descargar los 26 plugins en un solo ZIP · ARM64 · 741 KiB](https://github.com/TTplugs/TTplugs/releases/download/s2400-pack-v1/TTplugs-S2400-26-LV2-ARM64.zip)**
+**[Download all 26 plugins in one ZIP · ARM64 · 741 KiB](https://github.com/TTplugs/TTplugs/releases/download/s2400-pack-v1/TTplugs-S2400-26-LV2-ARM64.zip)**
 
-El paquete incluye **VinylTT R2** y los otros **25 plugins R1**. También puedes elegir entre las 15 descargas del catálogo.
+The bundle includes **VinylTT R2** and **25 R1 plugins**. You can also download the 15 projects separately below.
 
-[Instrumentos](#instrumentos) · [DrumSynth](#drumsynth) · [Cinta y vinilo](#cinta-y-vinilo) · [TT-20](#tt-20) · [Dinámica y graves](#dinámica-y-graves) · [Instalación](#instalación)
+[Instruments](#instruments) · [DrumSynth](#drumsynth) · [Tape and vinyl](#tape-and-vinyl) · [TT-20](#tt-20) · [Dynamics and bass](#dynamics-and-bass) · [Installation](#installation)
 
-Pulsa el nombre de cada plugin para consultar su panel y su guía de escucha. Los enlaces **ZIP** descargan los plugins compilados para la S2400.
+Click a plugin name for its panel layout and listening guide. The **ZIP** links download S2400 builds.
 
-### Instrumentos
+### Instruments
 
-| Plugin | Qué hace | Descarga |
+| Plugin | What it does | Download |
 | --- | --- | --- |
-| [HydraTT](https://github.com/TTplugs/HydraTT/blob/main/docs/HydraTT.md) | Sintetizador polifónico con legato y transiciones entre tablas de ondas. | [ZIP](https://github.com/TTplugs/HydraTT/releases/download/s2400-r1/HydraTT-S2400-R1-ARM64.zip) |
-| [TT6](https://github.com/TTplugs/TT6/blob/main/docs/TT6.md) | Sintetizador de seis operadores con FM, modulación en anillo y plegado de onda. | [ZIP](https://github.com/TTplugs/TT6/releases/download/s2400-r1/TT6-S2400-R1-ARM64.zip) |
-| [vibraphone](https://github.com/TTplugs/vibraphone/blob/main/docs/vibraphone.md) | Vibráfono de modelado físico con cuatro resonancias por golpe y trémolo ajustable. | [ZIP](https://github.com/TTplugs/vibraphone/releases/download/s2400-r1/vibraphone-S2400-R1-ARM64.zip) |
-| [T-oh-T](https://github.com/TTplugs/T-oh-T/blob/main/docs/T-oh-T.md) | Batería inspirada en las 808 y 909. El charles cerrado corta la cola del abierto. | [ZIP](https://github.com/TTplugs/T-oh-T/releases/download/s2400-r1/T-oh-T-S2400-R1-ARM64.zip) |
-| [drumTTing](https://github.com/TTplugs/drumTTing/blob/main/docs/drumTTing.md) | Sintetizador de percusión que combina oscilador, clic y ruido para crear bombos, aros y sonidos metálicos. | [ZIP](https://github.com/TTplugs/drumTTing/releases/download/s2400-r1/drumTTing-S2400-R1-ARM64.zip) |
+| [HydraTT](https://github.com/TTplugs/HydraTT/blob/main/docs/HydraTT.md) | Polyphonic wavetable synth with legato and smooth transitions between tables. The four new controls follow the original 29. | [ZIP](https://github.com/TTplugs/HydraTT/releases/download/s2400-r1/HydraTT-S2400-R1-ARM64.zip) |
+| [TT6](https://github.com/TTplugs/TT6/blob/main/docs/TT6.md) | Six-operator synth with FM, ring modulation and wavefolding. FBavg selects either the previous sample or the average of the last two samples for operator 6 feedback. | [ZIP](https://github.com/TTplugs/TT6/releases/download/s2400-r1/TT6-S2400-R1-ARM64.zip) |
+| [vibraphone](https://github.com/TTplugs/vibraphone/blob/main/docs/vibraphone.md) | Each strike excites four resonant modes tuned to the register. Partials near Nyquist fade out to reduce aliasing. Tremolo is adjustable. | [ZIP](https://github.com/TTplugs/vibraphone/releases/download/s2400-r1/vibraphone-S2400-R1-ARM64.zip) |
+| [T-oh-T](https://github.com/TTplugs/T-oh-T/blob/main/docs/T-oh-T.md) | Drum machine with 808 and 909 sounds. The closed hi-hat chokes the open one. Six oscillators drive the 808 cymbals, and MIDI hits start at the requested sample. | [ZIP](https://github.com/TTplugs/T-oh-T/releases/download/s2400-r1/T-oh-T-S2400-R1-ARM64.zip) |
+| [drumTTing](https://github.com/TTplugs/drumTTing/blob/main/docs/drumTTing.md) | Percussion synth with oscillator, click and noise sources. XFade smooths retriggers and OS2x enables oversampling. The first 30 controls keep their positions. | [ZIP](https://github.com/TTplugs/drumTTing/releases/download/s2400-r1/drumTTing-S2400-R1-ARM64.zip) |
 
 ### DrumSynth
 
-Un solo ZIP incluye los seis instrumentos. Puedes instalar cada voz por separado.
+One ZIP contains all six instruments. Install each voice separately.
 
-| Plugin | Qué hace | Descarga |
+| Plugin | What it does | Download |
 | --- | --- | --- |
-| [drumsynth-kick](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-kick.md) | Bombo con barrido de tono independiente de la caída de volumen. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
-| [drumsynth-snare](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-snare.md) | Caja que combina dos resonancias de parche con el ruido del bordón. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
-| [drumsynth-hihat](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-hihat.md) | Charles con dos bandas de ruido resonante para dar forma al brillo y al cuerpo. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
-| [drumsynth-tom](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-tom.md) | Tom con tres resonancias que se apagan a distinta velocidad. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
-| [drumsynth-clap](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-clap.md) | Palmadas sintéticas con separación ajustable entre golpes y una cola de ruido. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
-| [drumsynth-sub808](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-sub808.md) | Subgrave tipo 808 con deslizamiento entre notas y prioridad de la última tecla pulsada. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
+| [drumsynth-kick](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-kick.md) | Tone sets the initial pitch sweep up to 36 semitones. Its decay is independent of the volume envelope. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
+| [drumsynth-snare](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-snare.md) | Two resonances with different decay times form the drum body. Noise supplies the sound of the snare wires. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
+| [drumsynth-hihat](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-hihat.md) | Two independently excited resonant noise bands shape the brightness and body of the hi-hat. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
+| [drumsynth-tom](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-tom.md) | The two overtones at 1.59 and 2.14 times the fundamental decay independently. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
+| [drumsynth-clap](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-clap.md) | Tone sets the spacing between noise bursts. The tail has its own envelope. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
+| [drumsynth-sub808](https://github.com/TTplugs/drumsynth/blob/main/docs/drumsynth-sub808.md) | An 808-style bass voice with glide and last-note priority. It tracks held notes separately on each MIDI channel. | [ZIP × 6](https://github.com/TTplugs/drumsynth/releases/download/s2400-r1/drumsynth-S2400-R1-ARM64.zip) |
 
-### Cinta y vinilo
+### Tape and vinyl
 
-| Plugin | Qué hace | Descarga |
+| Plugin | What it does | Download |
 | --- | --- | --- |
-| [TTape202](https://github.com/TTplugs/TTape202/blob/main/docs/TTape202.md) | Eco de cinta de cuatro cabezales con divisiones de tempo y control de las colas al cambiar de modo. | [ZIP](https://github.com/TTplugs/TTape202/releases/download/s2400-r1/TTape202-S2400-R1-ARM64.zip) |
-| [LosTT](https://github.com/TTplugs/LosTT/blob/main/docs/LosTT.md) | Doce perfiles de coloración con fluctuaciones de velocidad, fallos de reproducción y apertura estéreo. | [ZIP](https://github.com/TTplugs/LosTT/releases/download/s2400-r1/LosTT-S2400-R1-ARM64.zip) |
-| [MelloTTape](https://github.com/TTplugs/MelloTTape/blob/main/docs/MelloTTape.md) | Degradación de cinta inspirada en el Mellotron, con frenado y arranque de velocidad variable. | [ZIP](https://github.com/TTplugs/MelloTTape/releases/download/s2400-r1/MelloTTape-S2400-R1-ARM64.zip) |
-| [VinylTT](https://github.com/TTplugs/VinylTT/blob/main/docs/VinylTT.md) | R2 incorpora ruido de superficie granular en Dust. Incluye marcas sincronizadas con el giro y freno de plato. | [ZIP R2](https://github.com/TTplugs/VinylTT/releases/download/s2400-r2/VinylTT-S2400-R2-ARM64.zip) |
-| [Origen](https://github.com/TTplugs/Origen/blob/main/docs/Origen.md) | Efecto lo-fi con reducción de frecuencia de muestreo, saturación, modulación y chorus. | [ZIP](https://github.com/TTplugs/Origen/releases/download/s2400-r1/Origen-S2400-R1-ARM64.zip) |
+| [TTape202](https://github.com/TTplugs/TTape202/blob/main/docs/TTape202.md) | Four-head tape echo with tempo divisions, variable speed and control over echo tails when switching modes. | [ZIP](https://github.com/TTplugs/TTape202/releases/download/s2400-r1/TTape202-S2400-R1-ARM64.zip) |
+| [LosTT](https://github.com/TTplugs/LosTT/blob/main/docs/LosTT.md) | Blend twelve tape colour profiles and adjust the stereo spread of speed fluctuations and dropouts. | [ZIP](https://github.com/TTplugs/LosTT/releases/download/s2400-r1/LosTT-S2400-R1-ARM64.zip) |
+| [MelloTTape](https://github.com/TTplugs/MelloTTape/blob/main/docs/MelloTTape.md) | Mellotron-style degradation with a stereo history buffer for long tape stops. Pressing Stop captures the current tempo. | [ZIP](https://github.com/TTplugs/MelloTTape/releases/download/s2400-r1/MelloTTape-S2400-R1-ARM64.zip) |
+| [VinylTT](https://github.com/TTplugs/VinylTT/blob/main/docs/VinylTT.md) | R2 adds granular surface noise to Dust. The effect also models periodic scratches, speed fluctuations and turntable braking. | [ZIP R2](https://github.com/TTplugs/VinylTT/releases/download/s2400-r2/VinylTT-S2400-R2-ARM64.zip) |
+| [Origen](https://github.com/TTplugs/Origen/blob/main/docs/Origen.md) | Lo-fi sample rate reduction with a fractional clock and interpolation at each capture point, plus saturation, modulation and chorus. | [ZIP](https://github.com/TTplugs/Origen/releases/download/s2400-r1/Origen-S2400-R1-ARM64.zip) |
 
 ### TT-20
 
-Un solo ZIP incluye los siete efectos. Puedes combinarlos en el orden que prefieras.
+One ZIP contains all seven effects. Put them in any order in your signal chain.
 
-| Plugin | Qué hace | Descarga |
+| Plugin | What it does | Download |
 | --- | --- | --- |
-| [TT-20-Noise](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Noise.md) | Añade ruido que sigue la intensidad de la entrada o baja de nivel con cada golpe. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
-| [TT-20-Wobble](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Wobble.md) | Modula la velocidad de reproducción para desafinar suavemente o crear oscilaciones estéreo. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
-| [TT-20-Distort](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Distort.md) | Seis tipos de distorsión aplicables a una banda de frecuencias concreta. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
-| [TT-20-Digital](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Digital.md) | Reduce la resolución en bits y la frecuencia de muestreo para crear texturas digitales. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
-| [TT-20-Space](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Space.md) | Reverberación de doce resonadores por canal con retardo previo y control del timbre. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
-| [TT-20-Magnetic](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Magnetic.md) | Simula el desgaste de la cinta, las fluctuaciones de nivel y las pérdidas breves de señal. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
-| [TT-200-Flux](https://github.com/TTplugs/TT-20/blob/main/docs/TT-200-Flux.md) | Procesador final de mezcla con ecualización, filtros y control de anchura estéreo. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
+| [TT-20-Noise](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Noise.md) | At zero Level the input passes through unchanged. Follow raises the noise with the input level, while Duck lowers it on loud hits. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
+| [TT-20-Wobble](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Wobble.md) | The delay stays centred as modulation depth changes. Set Depth or Mix to zero for the dry signal. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
+| [TT-20-Distort](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Distort.md) | Apply one of six distortion curves to a selected frequency band. R1 reduces aliasing and passes the input unchanged at zero Amount. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
+| [TT-20-Digital](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Digital.md) | The sampling clock preserves phase when the rate changes. The quantiser produces two levels at one bit, four at two bits and eight at three bits. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
+| [TT-20-Space](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Space.md) | Twelve tuned resonators per channel create a stereo reverb. Focus filters their sum outside the feedback loops. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
+| [TT-20-Magnetic](https://github.com/TTplugs/TT-20/blob/main/docs/TT-20-Magnetic.md) | Amount blends the dropouts as well as the tape wear. Smoothing on Amount and Drops reduces sudden level changes. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
+| [TT-200-Flux](https://github.com/TTplugs/TT-20/blob/main/docs/TT-200-Flux.md) | Master sets the final blend. Width moves from mono through normal stereo at 1 to the difference between channels. | [ZIP × 7](https://github.com/TTplugs/TT-20/releases/download/s2400-r1/TT-20-S2400-R1-ARM64.zip) |
 
-### Dinámica y graves
+### Dynamics and bass
 
-| Plugin | Qué hace | Descarga |
+| Plugin | What it does | Download |
 | --- | --- | --- |
-| [TT609](https://github.com/TTplugs/TT609/blob/main/docs/TT609.md) | Compresor y limitador estéreo inspirado en el 33609, con recuperación automática y mezcla en paralelo. | [ZIP](https://github.com/TTplugs/TT609/releases/download/s2400-r1/TT609-S2400-R1-ARM64.zip) |
-| [TT-Rider](https://github.com/TTplugs/TT-Rider/blob/main/docs/TT-Rider.md) | Ajusta el nivel de las notas del bajo para equilibrar la interpretación. El modo Live reduce la latencia. | [ZIP](https://github.com/TTplugs/TT-Rider/releases/download/s2400-r1/TT-Rider-S2400-R1-ARM64.zip) |
-| [TT-Renaissance](https://github.com/TTplugs/TT-Renaissance/blob/main/docs/TT-Renaissance.md) | Genera armónicos en dos bandas de graves para que el bajo se perciba en altavoces pequeños. | [ZIP](https://github.com/TTplugs/TT-Renaissance/releases/download/s2400-r1/TT-Renaissance-S2400-R1-ARM64.zip) |
+| [TT609](https://github.com/TTplugs/TT609/blob/main/docs/TT609.md) | Stereo compressor and limiter inspired by the 33609, with dual-stage automatic recovery, a direct dry path and smooth switching. | [ZIP](https://github.com/TTplugs/TT609/releases/download/s2400-r1/TT609-S2400-R1-ARM64.zip) |
+| [TT-Rider](https://github.com/TTplugs/TT-Rider/blob/main/docs/TT-Rider.md) | Tracks bass notes between 30 and 300 Hz to even out their levels. Live applies the correction earlier and port 14 reports latency to the host. | [ZIP](https://github.com/TTplugs/TT-Rider/releases/download/s2400-r1/TT-Rider-S2400-R1-ARM64.zip) |
+| [TT-Renaissance](https://github.com/TTplugs/TT-Renaissance/blob/main/docs/TT-Renaissance.md) | Generates second and third harmonics independently in two bass bands. Orig fades the original bass back in. | [ZIP](https://github.com/TTplugs/TT-Renaissance/releases/download/s2400-r1/TT-Renaissance-S2400-R1-ARM64.zip) |
 
-### Instalación
+### Installation
 
-1. Descarga el ZIP y descomprímelo. Si ya tienes una versión anterior, guarda una copia fuera de la carpeta de plugins.
-2. Copia las carpetas `.lv2` que quieras instalar al directorio de plugins de la tarjeta. Mantén juntos el archivo `.so` y los dos archivos `.ttl` de cada plugin.
-3. Vuelve a escanear los plugins en la S2400. Empieza con el volumen bajo y prueba los ajustes guardados en una copia del proyecto.
+1. Extract the ZIP. Back up any previous versions outside the plugin folder.
+2. Copy the `.lv2` folders you want to the card’s plugin directory. Keep each `.so` file and both `.ttl` files together.
+3. Rescan plugins on the S2400. Start at low volume and check saved settings on a copy of your project.
 
-Las compilaciones se probaron en Linux ARM64 bajo QEMU a 44,1 y 48 kHz. Queda pendiente la validación en la S2400 física.
+The builds were tested on Linux ARM64 under QEMU at 44.1 and 48 kHz. Testing on a physical S2400 is still pending.
 
-### Herramientas para S2400
+### S2400 tools
 
-**[Descargar TT6 Converter R1 (HTML)](https://github.com/TTplugs/TT6_Converter/releases/download/tt6-r1/TT6-Converter-R1.html)** · [Código y documentación](https://github.com/TTplugs/TT6_Converter)
+**[Download TT6 Converter R1 (HTML)](https://github.com/TTplugs/TT6_Converter/releases/download/tt6-r1/TT6-Converter-R1.html)** · [Source and documentation](https://github.com/TTplugs/TT6_Converter)
 
-Abre el archivo en tu navegador para convertir voces DX7 en formato SysEx a presets FXP o JSON para TT6 R1. También puedes exportar un banco completo en un ZIP. Funciona sin conexión.
+Open the HTML file in your browser to convert DX7 SysEx voices to TT6 R1 presets in FXP or JSON format. You can export an entire bank as a ZIP. The converter works offline.
 
-[Ver repositorios de S2400](https://github.com/search?q=user%3ATTplugs+topic%3As2400&type=repositories) · [Volver al índice](#ttplugs)
+[Browse S2400 repositories](https://github.com/search?q=user%3ATTplugs+topic%3As2400&type=repositories) · [Back to top](#ttplugs)
 
 ## Akai MPC
 
-Esta sección reúne los proyectos para MPC en modo autónomo. Aún no hay descargas públicas para esta plataforma.
+Projects for standalone MPC hardware will appear here when available.
 
-[Ver repositorios de MPC](https://github.com/search?q=user%3ATTplugs+topic%3Ampc&type=repositories) · [Volver al índice](#ttplugs)
+[Browse MPC repositories](https://github.com/search?q=user%3ATTplugs+topic%3Ampc&type=repositories) · [Back to top](#ttplugs)
 
 ## Roland SP-404MKII
 
-Aquí se publicarán los proyectos para la SP-404MKII junto con la versión de firmware compatible y las instrucciones de cada proyecto. Aún no hay descargas públicas.
+Future SP-404MKII downloads will include the supported firmware version and instructions for each project.
 
-[Ver repositorios de SP-404MKII](https://github.com/search?q=user%3ATTplugs+topic%3Asp404mk2&type=repositories) · [Volver al índice](#ttplugs)
+[Browse SP-404MKII repositories](https://github.com/search?q=user%3ATTplugs+topic%3Asp404mk2&type=repositories) · [Back to top](#ttplugs)
